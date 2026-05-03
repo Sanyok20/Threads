@@ -1,6 +1,5 @@
 ﻿namespace Threads
 {
-
     using System;
     using System.Linq;
     using System.Threading;
@@ -117,9 +116,9 @@
             for (int i = 0; i < numbers.Length; i++)
                 numbers[i] = rand.Next(1, 1000);
 
-            Thread t1 = new Thread(() => Console.WriteLine("Min: " + numbers.Min()));
-            Thread t2 = new Thread(() => Console.WriteLine("Max: " + numbers.Max()));
-            Thread t3 = new Thread(() => Console.WriteLine("Avg: " + numbers.Average()));
+            Thread t1 = new Thread(() => Console.WriteLine("Min : " + numbers.Min()));
+            Thread t2 = new Thread(() => Console.WriteLine("Max : " + numbers.Max()));
+            Thread t3 = new Thread(() => Console.WriteLine("Avg : " + numbers.Average()));
 
             t1.Start();
             t2.Start();
@@ -145,9 +144,9 @@
                 Console.WriteLine();
             });
 
-            Thread t2 = new Thread(() => Console.WriteLine("Min: " + numbers.Min()));
-            Thread t3 = new Thread(() => Console.WriteLine("Max: " + numbers.Max()));
-            Thread t4 = new Thread(() => Console.WriteLine("Avg: " + numbers.Average()));
+            Thread t2 = new Thread(() => Console.WriteLine("Min : " + numbers.Min()));
+            Thread t3 = new Thread(() => Console.WriteLine("Max : " + numbers.Max()));
+            Thread t4 = new Thread(() => Console.WriteLine("Avg : " + numbers.Average()));
 
             t1.Start();
             t2.Start();
